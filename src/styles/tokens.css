@@ -1,0 +1,166 @@
+/*
+ * FAULT//LINE — canonical design tokens
+ * Naming: --fl-<group>-<name>.
+ */
+
+:root {
+  color-scheme: dark;
+
+  /* ── 1. INK SURFACES (blue-violet tinted, darkest → lightest) ───────────── */
+  --fl-ink-0: #07080d;   /* app void, graph canvas */
+  --fl-ink-1: #0b0d15;   /* top bar, rail, status strip */
+  --fl-ink-2: #10131e;   /* side panels (navigator, inspector) */
+  --fl-ink-3: #161a28;   /* cards, node bodies, list rows */
+  --fl-ink-4: #1e2334;   /* hover, raised controls, inputs */
+  --fl-ink-5: #282e44;   /* pressed / active / selected row base */
+
+  /* Hairlines and control borders */
+  --fl-line-1: rgba(160, 170, 210, 0.08);  /* dividers inside panels */
+  --fl-line-2: rgba(160, 170, 210, 0.14);  /* card/node borders */
+  --fl-line-3: rgba(160, 170, 210, 0.24);  /* hovered borders, grid major */
+  --fl-line-control: #6b7290;               /* input/checkbox borders (>=3:1 on ink-3/4) */
+  --fl-grid-dot: rgba(160, 170, 210, 0.10);  /* canvas dot grid */
+
+  /* ── 2. TEXT ─────────────────────────────────────────────────────────────── */
+  --fl-text-1: #eef0f8;  /* primary: titles, values            15.2:1 on ink-3 */
+  --fl-text-2: #b9bfd3;  /* secondary: body, labels             9.5:1 on ink-3 */
+  --fl-text-3: #8f97b0;  /* tertiary: meta, timestamps          6.0:1 on ink-3 (min 4.6 on ink-5) */
+  --fl-text-4: #6b7290;  /* DISABLED / placeholder only — never for meaningful text */
+  --fl-text-on-hue: #07080d; /* text on any filled hue/status chip (>=6.6:1 on every hue) */
+
+  /* ── 3. BRAND ────────────────────────────────────────────────────────────── */
+  --fl-accent: #a597ff;          /* interactive accent: selection, links, active tab */
+  --fl-accent-strong: #6a58f0;   /* filled primary button bg (white text 4.9:1) */
+  --fl-accent-soft: rgba(165, 151, 255, 0.16);
+  --fl-accent-line: rgba(165, 151, 255, 0.45);
+  /* Spectrum: brand gradient used ONLY for wordmark, active module marker, progress, LIVE pulse */
+  --fl-spectrum: linear-gradient(90deg, #ff74b8 0%, #a597ff 38%, #3fd0ff 72%, #2fe0b8 100%);
+
+  /* ── 4. CATEGORY HUES (component taxonomy) ─────────────────────────────── */
+  /* base = icon/edge/text on ink; -soft = 16% fill; -deep = header gradient end */
+  --fl-cat-electrical: #ffcf3a;  --fl-cat-electrical-soft: rgba(255, 207, 58, 0.16);  --fl-cat-electrical-deep: #3a2f0e;
+  --fl-cat-lighting:   #b78cff;  --fl-cat-lighting-soft:   rgba(183, 140, 255, 0.16); --fl-cat-lighting-deep:   #2a1f45;
+  --fl-cat-plumbing:   #3fd0ff;  --fl-cat-plumbing-soft:   rgba(63, 208, 255, 0.16);  --fl-cat-plumbing-deep:   #0e3040;
+  --fl-cat-appliances: #6f9bff;  --fl-cat-appliances-soft: rgba(111, 155, 255, 0.16); --fl-cat-appliances-deep: #172649;
+  --fl-cat-hvac:       #2fe0b8;  --fl-cat-hvac-soft:       rgba(47, 224, 184, 0.16);  --fl-cat-hvac-deep:       #0d3530;
+  --fl-cat-hardware:   #ff74b8;  --fl-cat-hardware-soft:   rgba(255, 116, 184, 0.16); --fl-cat-hardware-deep:   #431a31;
+  --fl-cat-windows:    #c4ef5a;  --fl-cat-windows-soft:    rgba(196, 239, 90, 0.16);  --fl-cat-windows-deep:    #2c3812;
+  --fl-cat-interior:   #e8c493;  --fl-cat-interior-soft:   rgba(232, 196, 147, 0.16); --fl-cat-interior-deep:   #3a2f22;
+  --fl-cat-systems:    #a2b4d6;  --fl-cat-systems-soft:    rgba(162, 180, 214, 0.16); --fl-cat-systems-deep:    #232b3b;
+  --fl-cat-custom:     #d0d4e4;  --fl-cat-custom-soft:     rgba(208, 212, 228, 0.14); --fl-cat-custom-deep:     #2a2d38;
+
+  /* Location hues (hierarchy nodes) */
+  --fl-loc-property: #a597ff;  --fl-loc-property-deep: #241f4a;
+  --fl-loc-building: #8fa8ff;  --fl-loc-building-deep: #1c2548;
+  --fl-loc-unit:     #c9c3ff;  --fl-loc-unit-deep:     #262447;
+  --fl-loc-common:   #a2b4d6;  --fl-loc-common-deep:   #232b3b;
+  --fl-loc-room:     #9fb0cc;  --fl-loc-room-deep:     #1f2636;
+
+  /* ── 5. STATUS (reserved for real problems / states; ALWAYS paired with glyph + text) ── */
+  --fl-danger: #ff5c6c;  --fl-danger-soft: rgba(255, 92, 108, 0.16);  --fl-danger-line: rgba(255, 92, 108, 0.55);
+  --fl-warn:   #ff9447;  --fl-warn-soft:   rgba(255, 148, 71, 0.16);  --fl-warn-line:   rgba(255, 148, 71, 0.55);
+  --fl-ok:     #4fe39a;  --fl-ok-soft:     rgba(79, 227, 154, 0.14);  --fl-ok-line:     rgba(79, 227, 154, 0.45);
+  --fl-info:   #7cc4ff;  --fl-info-soft:   rgba(124, 196, 255, 0.14);
+  --fl-neutral:#9aa1b8;  --fl-neutral-soft:rgba(154, 161, 184, 0.14);
+
+  /* Occupancy & readiness (domain states, NOT problems) */
+  --fl-occ-occupied: #5fe3a8;  --fl-occ-occupied-soft: rgba(95, 227, 168, 0.18);
+  --fl-occ-vacant:   #a9b2ff;  --fl-occ-vacant-soft:   rgba(169, 178, 255, 0.16);
+  --fl-occ-unknown:  #9aa1b8;  --fl-occ-unknown-soft:  rgba(154, 161, 184, 0.12);
+  --fl-ready-ready:     #4fe39a;
+  --fl-ready-turnover:  #c79bff;
+  --fl-ready-notready:  #ff9447;
+  --fl-ready-unknown:   #9aa1b8;
+
+  /* ── 6. FOCUS ────────────────────────────────────────────────────────────── */
+  --fl-focus: #ece8ff;  /* 16.7:1 on ink-0; distinct from every category hue */
+  --fl-focus-ring: 0 0 0 2px var(--fl-ink-0), 0 0 0 4px var(--fl-focus);
+  --fl-focus-ring-inset: inset 0 0 0 2px var(--fl-focus);
+
+  /* ── 7. TYPOGRAPHY ───────────────────────────────────────────────────────── */
+  --fl-font-ui: "Inter", "Cantarell", "Noto Sans", system-ui, sans-serif;
+  --fl-font-display: "Inter Display", "Inter", "Cantarell", system-ui, sans-serif;
+  --fl-font-mono: "JetBrains Mono", "JetBrains Mono NL", "Noto Sans Mono", "DejaVu Sans Mono", ui-monospace, monospace;
+
+  /* size / line-height pairs */
+  --fl-fs-display: 28px;  --fl-lh-display: 32px;   /* unit headline "203" */
+  --fl-fs-metric:  26px;  --fl-lh-metric:  30px;   /* count tiles */
+  --fl-fs-title-lg:20px;  --fl-lh-title-lg:26px;   /* full-view titles */
+  --fl-fs-title:   15px;  --fl-lh-title:   20px;   /* panel / node / card titles */
+  --fl-fs-body:    14px;  --fl-lh-body:    20px;   /* default */
+  --fl-fs-body-sm: 13px;  --fl-lh-body-sm: 18px;   /* dense rows, meta */
+  --fl-fs-label:   12px;  --fl-lh-label:   16px;   /* field labels, chips */
+  --fl-fs-micro:   11px;  --fl-lh-micro:   14px;   /* MONO UPPERCASE section labels only */
+  --fl-fw-regular: 400; --fl-fw-medium: 500; --fl-fw-semibold: 600; --fl-fw-bold: 700;
+  --fl-tracking-tight: -0.02em;   /* display, metric */
+  --fl-tracking-micro: 0.08em;    /* mono uppercase labels */
+
+  /* ── 8. SPACING (4px base) ───────────────────────────────────────────────── */
+  --fl-space-0: 0; --fl-space-1: 2px; --fl-space-2: 4px; --fl-space-3: 6px; --fl-space-4: 8px;
+  --fl-space-5: 12px; --fl-space-6: 16px; --fl-space-7: 20px; --fl-space-8: 24px;
+  --fl-space-9: 32px; --fl-space-10: 40px; --fl-space-11: 56px;
+
+  /* ── 9. DENSITY (comfortable default; [data-density="compact"] overrides) ── */
+  --fl-control-h: 32px;   /* buttons, inputs, steppers */
+  --fl-row-h: 40px;       /* list rows */
+  --fl-chip-h: 22px;
+  --fl-panel-pad: 16px;
+  --fl-topbar-h: 48px;
+  --fl-rail-w: 60px;
+  --fl-statusbar-h: 30px;
+  --fl-navigator-w: 280px;   /* min 220, max 400 */
+  --fl-inspector-w: 380px;   /* min 320, max 560 */
+
+  /* ── 10. RADII ───────────────────────────────────────────────────────────── */
+  --fl-radius-xs: 4px;   /* chips' inner glyph boxes, slots */
+  --fl-radius-sm: 6px;   /* controls */
+  --fl-radius-md: 10px;  /* cards, nodes, slots grid */
+  --fl-radius-lg: 14px;  /* panels, dialogs */
+  --fl-radius-pill: 999px;
+
+  /* ── 11. ELEVATION ───────────────────────────────────────────────────────── */
+  --fl-elev-1: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 1px 2px rgba(0, 0, 0, 0.40);
+  --fl-elev-2: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 8px 24px rgba(0, 0, 0, 0.45);
+  --fl-elev-3: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 18px 56px rgba(0, 0, 0, 0.60);
+  /* Selection halo: --hue is set per element (category/location/status) */
+  --fl-halo: 0 0 0 1px var(--hue, var(--fl-accent)), 0 0 28px -6px var(--hue, var(--fl-accent));
+
+  /* ── 12. MOTION ──────────────────────────────────────────────────────────── */
+  --fl-dur-instant: 80ms;   /* hover/press color, focus ring */
+  --fl-dur-micro: 140ms;    /* chips, toggles, stepper value tick, checkbox */
+  --fl-dur-short: 180ms;    /* tooltips, popovers, menus */
+  --fl-dur-panel: 240ms;    /* inspector/navigator slide, view-mode crossfade */
+  --fl-dur-nav: 280ms;      /* drill-down, breadcrumb navigation, full-view open */
+  --fl-dur-graph: 320ms;    /* branch expand/collapse, relayout, camera fit/focus */
+  --fl-stagger: 18ms;       /* per child, capped at 8 children (max +144ms) */
+  /* exit = 70% of enter duration (use calc(var(--fl-dur-*) * 0.7)) */
+  --fl-ease-standard: cubic-bezier(0.2, 0, 0, 1);       /* moves, resizes, camera */
+  --fl-ease-enter: cubic-bezier(0.16, 1, 0.3, 1);       /* things arriving */
+  --fl-ease-exit: cubic-bezier(0.4, 0, 1, 1);           /* things leaving */
+  --fl-ease-node: cubic-bezier(0.34, 1.26, 0.64, 1);    /* graph node scale-in ONLY (≈4% overshoot) */
+}
+
+[data-density="compact"] {
+  --fl-control-h: 28px;
+  --fl-row-h: 32px;
+  --fl-chip-h: 20px;
+  --fl-panel-pad: 12px;
+  --fl-topbar-h: 44px;
+}
+
+/* Reduced motion: both OS preference and explicit app setting.
+   App setting [data-motion] wins: "full" ignores OS, "reduced"/"off" force. */
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion="full"]) {
+    --fl-dur-micro: 0ms; --fl-dur-short: 80ms; --fl-dur-panel: 80ms;
+    --fl-dur-nav: 80ms; --fl-dur-graph: 0ms; --fl-stagger: 0ms;
+  }
+}
+[data-motion="reduced"] {
+  --fl-dur-micro: 0ms; --fl-dur-short: 80ms; --fl-dur-panel: 80ms;
+  --fl-dur-nav: 80ms; --fl-dur-graph: 0ms; --fl-stagger: 0ms;
+}
+[data-motion="off"] {
+  --fl-dur-instant: 0ms; --fl-dur-micro: 0ms; --fl-dur-short: 0ms; --fl-dur-panel: 0ms;
+  --fl-dur-nav: 0ms; --fl-dur-graph: 0ms; --fl-stagger: 0ms;
+}

@@ -1,0 +1,8 @@
+{
+  "productName":"FAULTLINE",
+  "version":"0.1.0",
+  "identifier":"studio.qcpunks.faultline",
+  "build":{"beforeDevCommand":"npm run dev","devUrl":"http://127.0.0.1:1420","beforeBuildCommand":"npm run build","frontendDist":"../dist"},
+  "app":{"windows":[{"title":"FAULT//LINE","width":1440,"height":900,"minWidth":1100,"minHeight":700}],"security":{"csp":"default-src 'self'; connect-src 'self' ipc: http://ipc.localhost; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"}},
+  "bundle":{"active":false}
+}
