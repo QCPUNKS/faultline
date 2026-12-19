@@ -46,8 +46,10 @@ Tauri 2, Rust, React 18, TypeScript and Vite.
 
 ## Status
 
-Early release. SQLite storage, backup and restore, stock tracking, work orders and preventive maintenance are not included yet.
+Early release. SQLite storage, backup and restore, stock tracking, work orders and preventive maintenance are currently being re designed
+and will be included during the transition into the new year
 
 ## License
 
-Copyright Jevante Boxley. All rights reserved.
+Copyright Jevante Boxley. All Rights Reserved.
+Copyright QCPUNKS. All Rights Reserved.

@@ -20,7 +20,7 @@ export interface ValidationResult {
 }
 
 /**
- * Validates that unit label is non-empty and unique within its building.
+ * Validates that unit label is non-empty and unique within its building.                  Created By: Jevante Boxley
  * Duplicate labels across DIFFERENT buildings are explicitly allowed.
  */
 export function validateUnitLabelUnique(

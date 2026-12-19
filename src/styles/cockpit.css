@@ -1,6 +1,5 @@
 /*
- * FAULT//LINE — Cockpit Stylesheet
- * Consumes canonical --fl-* tokens from src/styles/tokens.css exclusively.
+ * FAULT//LINE — Stylesheet Created By: Jevante Boxley
  */
 
 *,
@@ -658,7 +657,7 @@ button {
   flex-direction: column;
 }
 
-/* ── Graph Canvas ─────────────────────────────── */
+/* ── Graph Canvas ─────── */
 .fl-graph-viewport {
   flex: 1;
   position: relative;

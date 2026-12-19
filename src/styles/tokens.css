@@ -1,12 +1,12 @@
 /*
- * FAULT//LINE — canonical design tokens
+ * FAULT//LINE — Created By: Jevante Boxley
  * Naming: --fl-<group>-<name>.
  */
 
 :root {
   color-scheme: dark;
 
-  /* ── 1. INK SURFACES (blue-violet tinted, darkest → lightest) ───────────── */
+  /* ── 1. INK SURFACES (blue-violet tinted, darkest → lightest) ─── */
   --fl-ink-0: #07080d;   /* app void, graph canvas */
   --fl-ink-1: #0b0d15;   /* top bar, rail, status strip */
   --fl-ink-2: #10131e;   /* side panels (navigator, inspector) */
@@ -21,14 +21,14 @@
   --fl-line-control: #6b7290;               /* input/checkbox borders (>=3:1 on ink-3/4) */
   --fl-grid-dot: rgba(160, 170, 210, 0.10);  /* canvas dot grid */
 
-  /* ── 2. TEXT ─────────────────────────────────────────────────────────────── */
+  /* ── 2. TEXT ──── */
   --fl-text-1: #eef0f8;  /* primary: titles, values            15.2:1 on ink-3 */
   --fl-text-2: #b9bfd3;  /* secondary: body, labels             9.5:1 on ink-3 */
   --fl-text-3: #8f97b0;  /* tertiary: meta, timestamps          6.0:1 on ink-3 (min 4.6 on ink-5) */
   --fl-text-4: #6b7290;  /* DISABLED / placeholder only — never for meaningful text */
   --fl-text-on-hue: #07080d; /* text on any filled hue/status chip (>=6.6:1 on every hue) */
 
-  /* ── 3. BRAND ────────────────────────────────────────────────────────────── */
+  /* ── 3. BRAND ───── */
   --fl-accent: #a597ff;          /* interactive accent: selection, links, active tab */
   --fl-accent-strong: #6a58f0;   /* filled primary button bg (white text 4.9:1) */
   --fl-accent-soft: rgba(165, 151, 255, 0.16);
@@ -72,12 +72,12 @@
   --fl-ready-notready:  #ff9447;
   --fl-ready-unknown:   #9aa1b8;
 
-  /* ── 6. FOCUS ────────────────────────────────────────────────────────────── */
+  /* ── 6. FOCUS ─── */
   --fl-focus: #ece8ff;  /* 16.7:1 on ink-0; distinct from every category hue */
   --fl-focus-ring: 0 0 0 2px var(--fl-ink-0), 0 0 0 4px var(--fl-focus);
   --fl-focus-ring-inset: inset 0 0 0 2px var(--fl-focus);
 
-  /* ── 7. TYPOGRAPHY ───────────────────────────────────────────────────────── */
+  /* ── 7. TYPOGRAPHY ──────────────────────────── */
   --fl-font-ui: "Inter", "Cantarell", "Noto Sans", system-ui, sans-serif;
   --fl-font-display: "Inter Display", "Inter", "Cantarell", system-ui, sans-serif;
   --fl-font-mono: "JetBrains Mono", "JetBrains Mono NL", "Noto Sans Mono", "DejaVu Sans Mono", ui-monospace, monospace;
@@ -95,7 +95,7 @@
   --fl-tracking-tight: -0.02em;   /* display, metric */
   --fl-tracking-micro: 0.08em;    /* mono uppercase labels */
 
-  /* ── 8. SPACING (4px base) ───────────────────────────────────────────────── */
+  /* ── 8. SPACING ─── */
   --fl-space-0: 0; --fl-space-1: 2px; --fl-space-2: 4px; --fl-space-3: 6px; --fl-space-4: 8px;
   --fl-space-5: 12px; --fl-space-6: 16px; --fl-space-7: 20px; --fl-space-8: 24px;
   --fl-space-9: 32px; --fl-space-10: 40px; --fl-space-11: 56px;
@@ -111,21 +111,21 @@
   --fl-navigator-w: 280px;   /* min 220, max 400 */
   --fl-inspector-w: 380px;   /* min 320, max 560 */
 
-  /* ── 10. RADII ───────────────────────────────────────────────────────────── */
+  /* ── 10. RADII ───── */
   --fl-radius-xs: 4px;   /* chips' inner glyph boxes, slots */
   --fl-radius-sm: 6px;   /* controls */
   --fl-radius-md: 10px;  /* cards, nodes, slots grid */
   --fl-radius-lg: 14px;  /* panels, dialogs */
   --fl-radius-pill: 999px;
 
-  /* ── 11. ELEVATION ───────────────────────────────────────────────────────── */
+  /* ── 11. ELEVATION ──────── */
   --fl-elev-1: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 1px 2px rgba(0, 0, 0, 0.40);
   --fl-elev-2: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 8px 24px rgba(0, 0, 0, 0.45);
   --fl-elev-3: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 18px 56px rgba(0, 0, 0, 0.60);
   /* Selection halo: --hue is set per element (category/location/status) */
   --fl-halo: 0 0 0 1px var(--hue, var(--fl-accent)), 0 0 28px -6px var(--hue, var(--fl-accent));
 
-  /* ── 12. MOTION ──────────────────────────────────────────────────────────── */
+  /* ── 12. MOTION ─── */
   --fl-dur-instant: 80ms;   /* hover/press color, focus ring */
   --fl-dur-micro: 140ms;    /* chips, toggles, stepper value tick, checkbox */
   --fl-dur-short: 180ms;    /* tooltips, popovers, menus */
